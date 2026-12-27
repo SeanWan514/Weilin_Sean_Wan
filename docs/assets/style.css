@@ -91,3 +91,37 @@ body{font-size:16px;line-height:1.7}.container{max-width:1160px;padding-left:40p
 
 /* A light pink deepens gradually with page depth. */
 body{background:linear-gradient(to bottom,#fffafa 0%,#fbe9e9 55%,#f3d8dc 100%);background-repeat:no-repeat}
+/* Research journeys */
+.journey-board { position:relative; width:100%; aspect-ratio:1000/650; margin:1.5rem 0 0; }
+.journey-map { position:absolute; left:14%; top:13.85%; width:72%; }
+.journey-map img { display:block; width:100%; height:auto; }
+.journey-routes { position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.journey-routes .route { fill:none; stroke:#9c5b6b; stroke-width:2.3; stroke-linecap:round; stroke-dasharray:5 7; opacity:.78; }
+.journey-routes .home-pin { fill:#513943; stroke:#fff8f6; stroke-width:3; }
+.journey-routes .trip-pin { fill:#bd5c73; stroke:#fff8f6; stroke-width:3; }
+.journey-routes .label-line { fill:none; stroke:#684b53; stroke-width:1.5; }
+.journey-routes text { font:600 17px system-ui,sans-serif; fill:#513943; paint-order:stroke; stroke:#fff9f6; stroke-width:5; stroke-linejoin:round; }
+.photo-arrows { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+.photo-arrows path { fill:none; stroke:#9c5b6b; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round; }
+.journey-card { position:absolute; width:20%; margin:0; padding:7px; background:#fffaf7; border:1px solid #e8d1d1; border-radius:8px; box-shadow:0 9px 25px #714b4b1a; }
+.journey-card img { display:block; width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:3px; }
+.journey-card figcaption { padding:.45rem .2rem .2rem; line-height:1.25; color:#513943; }
+.journey-card strong,.journey-card span { display:block; }
+.journey-card strong { font-size:clamp(.68rem,1.3vw,1rem); }
+.journey-card span { font-size:clamp(.56rem,1.05vw,.8rem); margin-top:.25rem; }
+.journey-rio { left:0; top:41%; transform:rotate(-2deg); }
+.journey-jeju { right:0; top:0; transform:rotate(2deg); }
+.journey-sydney { right:0; top:56%; transform:rotate(-2deg); }
+.journey-sydney img { object-position:center 35%; }
+.journey-credit { margin:.5rem 0 0; font-size:.8rem; color:#745c61; }
+@media (max-width:700px) {
+  .journey-board { aspect-ratio:auto; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+  .journey-map { position:relative; left:auto; top:auto; width:100%; grid-column:1/-1; }
+  .photo-arrows { display:none; }
+  .journey-card { position:relative; width:auto; left:auto; right:auto; top:auto; transform:none; }
+  .journey-card strong { font-size:.9rem; }
+  .journey-card span { font-size:.75rem; }
+}
+@media (max-width:490px) { .journey-board { grid-template-columns:1fr; } .journey-map { grid-column:auto; } .journey-card { display:grid; grid-template-columns:42% 1fr; align-items:center; gap:.7rem; } }
+
+.journey-card time { display:block; width:fit-content; margin-top:.3rem; padding:.15rem .3rem; border-radius:4px; background:#f4d4dd; color:#762d47; font-size:clamp(.6rem,1.05vw,.7rem); font-weight:700; }

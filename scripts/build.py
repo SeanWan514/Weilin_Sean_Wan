@@ -196,7 +196,7 @@ def timeline():
 
 def main():
     pages = {
-        'index.html':(NAME,home(),'Home'),
+        'index.html':(NAME,home()+(ROOT / 'content/travel.html').read_text(),'Home'),
         'research/index.html':('Research · '+NAME,research_index(),'Research'),
         'experience/index.html':('Experience · '+NAME,experience(),'Experience'),
         'community/index.html':('Community · '+NAME,community(),'Community'),
