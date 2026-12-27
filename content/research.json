@@ -45,7 +45,7 @@
     ],
     "status": "Accepted for publication",
     "venue": "GreenMM workshop at ACM Multimedia 2026",
-    "summary": "I developed a reliability-constrained pipeline that chooses a visual-token pruning budget or a dense fallback before a single VLM call, without fine-tuning the backbone. The work evaluates energy savings alongside a calibrated unsafe-acceptance limit.",
+    "summary": "I developed a reliability-constrained pipeline that chooses a visual-token pruning budget or a dense fallback before a single VLM call, without fine-tuning the backbone. The SCOPE-based controller achieved replicated energy savings of 11.87% for LLaVA-1.5-7B and 10.62% for LLaVA-1.5-13B relative to matched dense inference, while meeting the calibrated unsafe-acceptance limit.",
     "question": "Can a VLM use fewer visual tokens while preserving dense-model response behavior under a calibrated reliability constraint?",
     "contributions": [
       "Constructed safety labels measuring preservation of dense-model responses on original images and eligible visual interventions.",
