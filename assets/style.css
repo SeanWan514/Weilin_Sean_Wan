@@ -60,3 +60,34 @@ body{font-size:16px;line-height:1.7}.container{max-width:1160px;padding-left:40p
 
 .page-top h1,.section>h2{font-family:Georgia,serif;font-weight:700;letter-spacing:-.025em}
 .page-top .eyebrow{color:#93415b;text-transform:uppercase;letter-spacing:.12em;font-weight:700}
+/* A quiet, full-viewport introduction */
+.cover{box-sizing:border-box;width:100vw;margin-left:calc(50% - 50vw);min-height:calc(100svh - 72px);padding:clamp(36px,5vw,72px) max(24px,calc((100vw - 1100px)/2));display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,380px);align-items:center;gap:clamp(36px,7vw,100px);background:#f3d9e2;color:#382730}
+.cover-eyebrow{margin:0 0 18px;color:#744659;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.cover h1{margin:0;max-width:9ch;font-family:Georgia,serif;font-size:clamp(48px,6.6vw,88px);font-weight:700;line-height:1.02;letter-spacing:-.04em}
+.cover-summary{margin:24px 0 34px;font-size:clamp(16px,1.6vw,20px);line-height:1.5}
+.cover-link{display:inline-flex;align-items:center;gap:18px;padding:12px 0;border-bottom:2px solid currentColor;color:inherit;font-weight:700;text-decoration:none}
+.cover-link:hover{color:#914761}.cover-link:focus-visible{outline:3px solid #71364e;outline-offset:5px}
+.cover-photo img{display:block;width:100%;height:min(62vh,480px);object-fit:cover;object-position:center 35%;border-radius:4px 90px 4px 4px;box-shadow:0 20px 45px rgba(83,41,59,.18)}
+.hero.about{display:block;scroll-margin-top:90px;margin-top:48px}.hero.about>div{max-width:850px}.hero.about h2{margin:0 0 18px;font-family:Georgia,serif;font-size:clamp(32px,4vw,46px);font-weight:700;letter-spacing:-.035em}
+@media(max-width:760px){.cover{grid-template-columns:1fr;gap:28px;padding:40px 24px;min-height:calc(100svh - 64px)}.cover h1{font-size:clamp(42px,11vw,64px)}.cover-summary{margin:16px 0 20px}.cover-photo{max-width:300px}.cover-photo img{height:min(38vh,310px);border-radius:4px 64px 4px 4px}.hero.about{margin-top:32px}}
+
+/* Bridge the portrait's warm stone tones with the cover */
+.cover{background:linear-gradient(110deg,#fae5e3 0%,#f7dedc 58%,#e9ddd6 100%)}
+.cover-photo{padding:12px;background:rgba(255,251,247,.72);border:1px solid rgba(103,74,67,.16);border-radius:8px 100px 8px 8px;box-shadow:0 20px 48px rgba(83,50,48,.14)}
+.cover-photo img{height:min(60vh,460px);border-radius:3px 80px 3px 3px;box-shadow:none}
+@media(max-width:760px){.cover-photo{padding:8px;border-radius:7px 72px 7px 7px}.cover-photo img{height:min(36vh,290px);border-radius:3px 58px 3px 3px}}
+
+
+/* A full-page cover that yields to the site on entry. */
+.home-site{display:none}
+.home-site:target{display:block}
+.home-site:target ~ .cover{display:none}
+@supports selector(:has(*)){.home-site:has(:target){display:block}.home-site:has(:target) ~ .cover{display:none}}
+.cover{width:100%;margin:0;min-height:100svh}
+
+.collaborators{margin:0 0 18px}.collaborators summary{cursor:pointer;color:#914761;font-weight:700;font-size:.9rem}.collaborators p{margin:12px 0 0}
+
+@media(max-width:760px){.cover{align-content:center;gap:clamp(20px,4vh,36px)}.cover-photo{justify-self:center}}
+
+/* A light pink deepens gradually with page depth. */
+body{background:linear-gradient(to bottom,#fffafa 0%,#fbe9e9 55%,#f3d8dc 100%);background-repeat:no-repeat}
