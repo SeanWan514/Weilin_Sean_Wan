@@ -19,11 +19,11 @@
     "contributions": [
       "Developing a grounded assembly dataset that links manual diagrams to detailed instructions, component annotations, and source evidence through model-assisted labeling and comprehensive human review.",
       "Designing a pipeline from structured visual evidence through semantic and part-based retrieval to image-conditioned instruction generation.",
-      "Preparing reusable supervision for retrieval evaluation and VLM fine-tuning, with subsequent fine-tuning and RAG integration aimed at transferring knowledge from the curated assembly corpus."
+      "Ran an integrated experiment using a fine-tuned VLM with retrieval and image-conditioned generation."
     ],
     "findings": [],
     "limitations": [
-      "Dataset development and framework design are ongoing. VLM fine-tuning, RAG integration, and cross-design transfer are intended stages of the work.",
+      "Dataset development and framework design remain ongoing; dataset completion, performance results, and cross-design transfer remain separate from the confirmed integrated experiment.",
       "The manuscript is in preparation for a planned January 2027 ACL Rolling Review submission."
     ],
     "links": [],
@@ -43,15 +43,15 @@
       "Shilin Ou",
       "Luyao Zhang"
     ],
-    "status": "Accepted for publication",
+    "status": "Accepted for publication · Selected oral",
     "venue": "GreenMM workshop at ACM Multimedia 2026",
     "summary": "I developed a reliability-constrained pipeline that chooses a visual-token pruning budget or a dense fallback before a single VLM call, without fine-tuning the backbone. The SCOPE-based controller achieved replicated energy savings of 11.87% for LLaVA-1.5-7B and 10.62% for LLaVA-1.5-13B relative to matched dense inference, while meeting the calibrated unsafe-acceptance limit.",
     "question": "Can a VLM use fewer visual tokens while preserving dense-model response behavior under a calibrated reliability constraint?",
     "contributions": [
       "Constructed safety labels measuring preservation of dense-model responses on original images and eligible visual interventions.",
       "Trained budget-specific risk predictors using pre-inference features and calibrated a policy that selects a pruning budget or dense fallback for one VLM call.",
-      "Benchmarked on POPE, MMStar, and VisualCounterFact using group-isolated prospective evaluation, independent replication draws, and paired GPU telemetry.",
-      "First-authored the paper accepted for publication at the ACM Multimedia 2026 GreenMM workshop."
+      "Evaluated a 900-query prospective benchmark on POPE, MMStar, and VisualCounterFact; measured energy on a separate 630-query workload.",
+      "Co-first-authored with Shilin Ou; selected for an oral presentation at the ACM Multimedia 2026 GreenMM workshop."
     ],
     "findings": [
       "The SCOPE-based controller achieved replicated energy savings of 11.87% for LLaVA-1.5-7B and 10.62% for LLaVA-1.5-13B relative to matched dense inference, while meeting the calibrated unsafe-acceptance limit."
@@ -68,7 +68,7 @@
       {
         "label": "Code",
         "url": "https://github.com/SeanWan514/ViRel-Budget"
-      }
+      }, {"label": "Dataset", "url": "https://huggingface.co/datasets/SeanWan05/ViRel-Budget"}
     ],
     "citation": "Sean Wan, Shilin Ou, and Luyao Zhang. ViRel-Budget: Reliability-Constrained Visual-Token Budgeting for Green Vision-Language Inference. GreenMM workshop at ACM Multimedia 2026. Accepted for publication."
   },
@@ -98,7 +98,7 @@
       "First-authored the paper accepted with a selected oral presentation at the KDD 2026 Workshop on Evaluation and Trustworthiness of Agentic AI."
     ],
     "findings": [
-      "Calibrated agents surpassed historical persistence on aggregate performance in the stress-enriched evaluation.",
+      "Five of six calibrated agents exceeded historical persistence on macro-F1 in the stress-enriched evaluation.",
       "The evaluation revealed substantial rare-event failures that accuracy alone overlooked."
     ],
     "limitations": [
@@ -113,7 +113,7 @@
       {
         "label": "Code",
         "url": "https://github.com/SeanWan514/StableEval-Arena"
-      }
+      }, {"label": "Dataset", "url": "https://huggingface.co/datasets/SeanWan05/stableeval-arena"}
     ],
     "citation": "Sean Wan, Dongping Liu, and Luyao Zhang. StableEval Arena: A Cost-Aware Agentic Benchmark for Stablecoin Price Stability Prediction. KDD 2026 Workshop on Evaluation and Trustworthiness of Agentic AI. Selected oral presentation."
   },
@@ -158,13 +158,13 @@
       {
         "label": "Code",
         "url": "https://github.com/SeanWan514/MolAS_Active_Learning"
-      }
+      }, {"label": "Dataset", "url": "https://huggingface.co/datasets/SeanWan05/MolAS-Active-Learning"}, {"label": "NeurIPS listing", "url": "https://neurips.cc/virtual/2026/loc/sydney/161099"}
     ],
     "citation": "Sean Wan, Jiabao Brad Wang, and Mustafa Mısır. Active Learning for Molecular-Docking Algorithm Selection under Heterogeneous Runtime. NeurIPS 2026 Workshop on AI for Drug Discovery: Bridging the Translation Gap. Accepted."
   },
   {
     "id": "portfolio-selection",
-    "title": "Generative-AI-Assisted Portfolio Algorithm Selection under Asset-Family Shift",
+    "title": "Evaluating Learned Representations and LLM-Generated Features for Portfolio Algorithm Selection",
     "shortTitle": "Portfolio Algorithm Selection",
     "theme": "Generalizable algorithm selection under distribution shift",
     "dates": "July 2025–March 2026",
@@ -179,8 +179,8 @@
       "Siyong Luo",
       "Mustafa Mısır"
     ],
-    "status": "Manuscript in preparation",
-    "venue": "Planned: AAAI 2027 Workshop on Foundation Models and Generative AI for Finance (FinFM)",
+    "status": "Under review",
+    "venue": "Expert Systems with Applications",
     "summary": "As a fully funded DKU–SUFE Summer Research Scholar, I developed a portfolio algorithm-selection pipeline comparing LLM-generated features, pretrained time-series embeddings, and portfolio-trained Transformer representations under distribution shift.",
     "question": "Which representations help portfolio algorithm selectors transfer across asset families and forward in time?",
     "contributions": [
@@ -193,9 +193,9 @@
     ],
     "limitations": [
       "The 12.4-percentage-point improvement is relative to the market-feature random-forest selector in the 2025 forward test.",
-      "The manuscript is in preparation, with submission to the AAAI 2027 FinFM workshop planned."
+      "The manuscript is under review at Expert Systems with Applications."
     ],
     "links": [],
-    "citation": "Sean Wan, Haoyuan Zheng, Henghao Jiang, Zhaoxu Lin, Siyong Luo, and Mustafa Mısır. Generative-AI-Assisted Portfolio Algorithm Selection under Asset-Family Shift. Manuscript in preparation; planned submission to the AAAI 2027 Workshop on Foundation Models and Generative AI for Finance (FinFM)."
+    "citation": "Sean Wan, Haoyuan Zheng, Henghao Jiang, Zhaoxu Lin, Siyong Luo, and Mustafa Mısır. Evaluating Learned Representations and LLM-Generated Features for Portfolio Algorithm Selection. Under review at Expert Systems with Applications."
   }
 ]

@@ -18,8 +18,8 @@
     {
       "id": "lark",
       "organization": "Lark (Feishu), ByteDance",
-      "role": "Machine Learning Intern",
-      "dates": "January–April 2025",
+      "role": "Data Analyst Intern",
+      "dates": "January–May 2025",
       "location": "Kunshan, China · Remote",
       "url": "",
       "summary": "Analyzed adoption and engagement signals for Lark’s Indonesia localization project.",
@@ -78,7 +78,7 @@
       "id": "student-leaders-board",
       "organization": "Duke Kunshan University Student Leaders Board",
       "role": "Co-Chair",
-      "dates": "January 2026–Present · Term ends December 2026",
+      "dates": "January–December 2026",
       "location": "Kunshan, China",
       "url": "https://campus-life.dukekunshan.edu.cn/student-leader-board/",
       "summary": "Representing students through institutional advocacy, feedback mechanisms, and campus programming.",
@@ -132,7 +132,7 @@
     {
       "role": "Teaching Assistant",
       "course": "DKU STATS 302 / COMPSCI 309 · Principles of Machine Learning",
-      "term": "Fall 2026"
+      "term": "Fall 2026; Spring 2027 (upcoming)"
     },
     {
       "role": "Peer Tutor",
@@ -161,6 +161,7 @@
     }
   ],
   "awards": [
+    {"name": "Interdisciplinary Data Spark funding for StateDelta", "date": "December 2026"}, {"name": "Dean's List with Distinction, Duke Kunshan University", "date": "Fall 2026"},
     {
       "name": "National Encouragement Scholarship (China)",
       "date": "October 2026"
@@ -184,7 +185,7 @@
     {
       "name": "DKU–SUFE Research Scholar · Fully funded",
       "date": "June 2025"
-    },
+    }, {"name": "Outstanding Student Award associated with the DKU-SUFE scholarship", "date": "June 2025"},
     {
       "name": "Outstanding Peer Tutor Award, Duke Kunshan University · Community selected",
       "date": "May 2025"
@@ -205,7 +206,7 @@
   "education": [
     {
       "institution": "Duke University",
-      "degree": "B.S. in Interdisciplinary Studies",
+      "degree": "B.S. in Interdisciplinary Studies · Concentrations in Applied Math & Computational Science and Computer Science",
       "dates": "Dual-degree program · August 2023–Expected May 2027",
       "details": [
         "Dual-degree undergraduate program with Duke Kunshan University.",
@@ -217,7 +218,7 @@
       "degree": "B.S. in Applied Mathematics and Computational Sciences · Computer Science Track",
       "dates": "August 2023–Expected May 2027",
       "details": [
-        "Cumulative GPA: 3.810 / 4.000.",
+        "DKU GPA: 3.810 / 4.000.",
         "Relevant coursework includes artificial intelligence, machine learning, algorithms, databases, data science, and probability and statistics."
       ]
     }
@@ -350,7 +351,7 @@
       "href": "/experience/#liberata-pm"
     },
     {
-      "date": "January 2026–Present",
+      "date": "January 2026–December 2026",
       "sort": "2026-01-01",
       "category": "Community",
       "title": "DKU Student Leaders Board Co-Chair",
@@ -406,10 +407,10 @@
       "href": "/community/#teaching"
     },
     {
-      "date": "January–April 2025",
+      "date": "January–May 2025",
       "sort": "2025-01-01",
       "category": "Industry",
-      "title": "Lark · Machine Learning Intern",
+      "title": "Lark · Data Analyst Intern",
       "summary": "Analyzed user adoption and engagement for Indonesia localization.",
       "href": "/experience/#lark"
     },
